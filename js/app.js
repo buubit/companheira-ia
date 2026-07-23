@@ -258,6 +258,53 @@ function renderChatFigure(expressionId) {
   Compositor.render(el('chat-figure'), state.halfbodyOptions.canvas, layers);
 }
 
+// ---- "Talking" mouth-flap + idle blink, built from the existing expression
+// art (no new assets): cycles through open/closed-mouth frames while a
+// message is being delivered, then settles on the emotional expression.
+const TALK_FRAMES = ['normal', 'smile-1', 'surprised'];
+const TALK_FRAME_MS = 170;
+const BLINK_EXPRESSION = 'happy-2'; // only frame with closed eyes in the pack
+const BLINK_MS = 120;
+
+function talkDurationFor(text) {
+  return Math.min(4200, Math.max(900, text.length * 45));
+}
+
+function talkAnimation(text, targetExpression, onSettled) {
+  state.isTalking = true;
+  let frame = 0;
+  const durationMs = talkDurationFor(text);
+  const iv = setInterval(() => {
+    renderChatFigure(TALK_FRAMES[frame % TALK_FRAMES.length]);
+    frame++;
+  }, TALK_FRAME_MS);
+  setTimeout(() => {
+    clearInterval(iv);
+    state.isTalking = false;
+    state.settledExpression = targetExpression;
+    renderChatFigure(targetExpression);
+    if (onSettled) onSettled();
+  }, durationMs);
+}
+
+function scheduleBlink() {
+  const delay = 2800 + Math.random() * 3200;
+  setTimeout(() => {
+    if (!state.isTalking && el('screen-chat').classList.contains('active')) {
+      const settled = state.settledExpression || 'normal';
+      renderChatFigure(BLINK_EXPRESSION);
+      setTimeout(() => renderChatFigure(settled), BLINK_MS);
+    }
+    scheduleBlink();
+  }, delay);
+}
+
+function ensureBlinkLoop() {
+  if (state.blinkLoopStarted) return;
+  state.blinkLoopStarted = true;
+  scheduleBlink();
+}
+
 function appendMessage(who, text) {
   const div = document.createElement('div');
   div.className = 'msg ' + who;
@@ -274,16 +321,17 @@ function startChat() {
   el('typing-name').textContent = c.herName;
   el('chat-messages').innerHTML = '';
   state.messages = [];
+  state.settledExpression = 'normal';
   renderChatFigure('normal');
   showScreen('screen-chat');
   el('chat-input').focus();
+  ensureBlinkLoop();
 
   const opening = Personalities.openingLine(c.archetype, c.userName, c.aboutUser);
   showTyping(true);
   setTimeout(() => {
     showTyping(false);
-    renderChatFigure('smile-1');
-    appendMessage('her', opening);
+    talkAnimation(opening, 'smile-1', () => appendMessage('her', opening));
   }, 900);
 }
 
@@ -298,8 +346,7 @@ function handleUserMessage(text) {
   showTyping(true);
   setTimeout(() => {
     showTyping(false);
-    renderChatFigure(expression);
-    appendMessage('her', replyText);
+    talkAnimation(replyText, expression, () => appendMessage('her', replyText));
   }, delay);
 }
 
@@ -325,12 +372,14 @@ function clearSavedState() {
 async function resumeSavedChat(saved) {
   state.character = saved.character;
   state.messages = [];
+  state.settledExpression = 'normal';
   el('chat-name').textContent = saved.character.herName;
   el('typing-name').textContent = saved.character.herName;
   el('chat-messages').innerHTML = '';
   renderChatFigure('normal');
   (saved.messages || []).forEach((m) => appendMessage(m.who, m.text));
   showScreen('screen-chat');
+  ensureBlinkLoop();
 }
 
 // ---------------- Wiring ----------------

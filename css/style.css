@@ -160,6 +160,12 @@ textarea.quiz-input { min-height: 90px; resize: vertical; font-family: inherit; 
 .figure-halfbody {
   width: min(90%, 480px);
   filter: drop-shadow(0 0 40px rgba(255,93,162,0.15));
+  animation: breathe 4.2s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+@keyframes breathe {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-5px) scale(1.008); }
 }
 .chat-panel {
   flex: 1 1 60%;
