@@ -1,0 +1,1440 @@
+{
+  "canvas": {
+    "width": 1250,
+    "height": 1500
+  },
+  "tree": [
+    {
+      "name": "Paper",
+      "path": [
+        "Paper"
+      ],
+      "isGroup": false,
+      "hidden": true,
+      "z": 0,
+      "left": 0,
+      "top": 0,
+      "width": 1250,
+      "height": 1500,
+      "file": "assets/halfbody/paper.png"
+    },
+    {
+      "name": "Hair Behind",
+      "path": [
+        "Hair Behind"
+      ],
+      "isGroup": true,
+      "hidden": false,
+      "children": [
+        {
+          "name": "Style 1",
+          "path": [
+            "Hair Behind",
+            "Style 1"
+          ],
+          "isGroup": true,
+          "hidden": true,
+          "children": [
+            {
+              "name": "Blonde",
+              "path": [
+                "Hair Behind",
+                "Style 1",
+                "Blonde"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 1,
+              "left": 407,
+              "top": 168,
+              "width": 395,
+              "height": 461,
+              "file": "assets/halfbody/hair-behind-style-1-blonde.png"
+            },
+            {
+              "name": "Brown",
+              "path": [
+                "Hair Behind",
+                "Style 1",
+                "Brown"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 2,
+              "left": 407,
+              "top": 168,
+              "width": 395,
+              "height": 461,
+              "file": "assets/halfbody/hair-behind-style-1-brown.png"
+            },
+            {
+              "name": "Silver",
+              "path": [
+                "Hair Behind",
+                "Style 1",
+                "Silver"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 3,
+              "left": 407,
+              "top": 168,
+              "width": 395,
+              "height": 461,
+              "file": "assets/halfbody/hair-behind-style-1-silver.png"
+            },
+            {
+              "name": "Pink",
+              "path": [
+                "Hair Behind",
+                "Style 1",
+                "Pink"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 4,
+              "left": 407,
+              "top": 168,
+              "width": 395,
+              "height": 461,
+              "file": "assets/halfbody/hair-behind-style-1-pink.png"
+            },
+            {
+              "name": "Black",
+              "path": [
+                "Hair Behind",
+                "Style 1",
+                "Black"
+              ],
+              "isGroup": false,
+              "hidden": false,
+              "z": 5,
+              "left": 407,
+              "top": 168,
+              "width": 395,
+              "height": 461,
+              "file": "assets/halfbody/hair-behind-style-1-black.png"
+            }
+          ]
+        },
+        {
+          "name": "Style 2",
+          "path": [
+            "Hair Behind",
+            "Style 2"
+          ],
+          "isGroup": true,
+          "hidden": true,
+          "children": [
+            {
+              "name": "Blonde",
+              "path": [
+                "Hair Behind",
+                "Style 2",
+                "Blonde"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 6,
+              "left": 391,
+              "top": 168,
+              "width": 455,
+              "height": 882,
+              "file": "assets/halfbody/hair-behind-style-2-blonde.png"
+            },
+            {
+              "name": "Brown",
+              "path": [
+                "Hair Behind",
+                "Style 2",
+                "Brown"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 7,
+              "left": 391,
+              "top": 168,
+              "width": 455,
+              "height": 882,
+              "file": "assets/halfbody/hair-behind-style-2-brown.png"
+            },
+            {
+              "name": "Silver",
+              "path": [
+                "Hair Behind",
+                "Style 2",
+                "Silver"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 8,
+              "left": 391,
+              "top": 168,
+              "width": 455,
+              "height": 882,
+              "file": "assets/halfbody/hair-behind-style-2-silver.png"
+            },
+            {
+              "name": "Pink",
+              "path": [
+                "Hair Behind",
+                "Style 2",
+                "Pink"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 9,
+              "left": 391,
+              "top": 168,
+              "width": 455,
+              "height": 882,
+              "file": "assets/halfbody/hair-behind-style-2-pink.png"
+            },
+            {
+              "name": "Black",
+              "path": [
+                "Hair Behind",
+                "Style 2",
+                "Black"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 10,
+              "left": 391,
+              "top": 168,
+              "width": 455,
+              "height": 882,
+              "file": "assets/halfbody/hair-behind-style-2-black.png"
+            }
+          ]
+        },
+        {
+          "name": "Style 3",
+          "path": [
+            "Hair Behind",
+            "Style 3"
+          ],
+          "isGroup": true,
+          "hidden": true,
+          "children": [
+            {
+              "name": "Blonde",
+              "path": [
+                "Hair Behind",
+                "Style 3",
+                "Blonde"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 11,
+              "left": 354,
+              "top": 176,
+              "width": 554,
+              "height": 440,
+              "file": "assets/halfbody/hair-behind-style-3-blonde.png"
+            },
+            {
+              "name": "Brown",
+              "path": [
+                "Hair Behind",
+                "Style 3",
+                "Brown"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 12,
+              "left": 354,
+              "top": 176,
+              "width": 554,
+              "height": 440,
+              "file": "assets/halfbody/hair-behind-style-3-brown.png"
+            },
+            {
+              "name": "Silver",
+              "path": [
+                "Hair Behind",
+                "Style 3",
+                "Silver"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 13,
+              "left": 354,
+              "top": 176,
+              "width": 554,
+              "height": 440,
+              "file": "assets/halfbody/hair-behind-style-3-silver.png"
+            },
+            {
+              "name": "Pink",
+              "path": [
+                "Hair Behind",
+                "Style 3",
+                "Pink"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 14,
+              "left": 354,
+              "top": 176,
+              "width": 554,
+              "height": 440,
+              "file": "assets/halfbody/hair-behind-style-3-pink.png"
+            },
+            {
+              "name": "Black",
+              "path": [
+                "Hair Behind",
+                "Style 3",
+                "Black"
+              ],
+              "isGroup": false,
+              "hidden": false,
+              "z": 15,
+              "left": 354,
+              "top": 176,
+              "width": 554,
+              "height": 440,
+              "file": "assets/halfbody/hair-behind-style-3-black.png"
+            }
+          ]
+        },
+        {
+          "name": "Style 4",
+          "path": [
+            "Hair Behind",
+            "Style 4"
+          ],
+          "isGroup": true,
+          "hidden": false,
+          "children": [
+            {
+              "name": "Blonde",
+              "path": [
+                "Hair Behind",
+                "Style 4",
+                "Blonde"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 16,
+              "left": 435,
+              "top": 116,
+              "width": 547,
+              "height": 635,
+              "file": "assets/halfbody/hair-behind-style-4-blonde.png"
+            },
+            {
+              "name": "Brown",
+              "path": [
+                "Hair Behind",
+                "Style 4",
+                "Brown"
+              ],
+              "isGroup": false,
+              "hidden": false,
+              "z": 17,
+              "left": 435,
+              "top": 116,
+              "width": 547,
+              "height": 635,
+              "file": "assets/halfbody/hair-behind-style-4-brown.png"
+            },
+            {
+              "name": "Silver",
+              "path": [
+                "Hair Behind",
+                "Style 4",
+                "Silver"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 18,
+              "left": 435,
+              "top": 116,
+              "width": 547,
+              "height": 635,
+              "file": "assets/halfbody/hair-behind-style-4-silver.png"
+            },
+            {
+              "name": "Pink",
+              "path": [
+                "Hair Behind",
+                "Style 4",
+                "Pink"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 19,
+              "left": 435,
+              "top": 116,
+              "width": 547,
+              "height": 635,
+              "file": "assets/halfbody/hair-behind-style-4-pink.png"
+            },
+            {
+              "name": "Black",
+              "path": [
+                "Hair Behind",
+                "Style 4",
+                "Black"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 20,
+              "left": 435,
+              "top": 116,
+              "width": 547,
+              "height": 635,
+              "file": "assets/halfbody/hair-behind-style-4-black.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Base Body",
+      "path": [
+        "Base Body"
+      ],
+      "isGroup": false,
+      "hidden": false,
+      "z": 21,
+      "left": 282,
+      "top": 186,
+      "width": 766,
+      "height": 1317,
+      "file": "assets/halfbody/base-body.png"
+    },
+    {
+      "name": "Blush",
+      "path": [
+        "Blush"
+      ],
+      "isGroup": true,
+      "hidden": false,
+      "children": [
+        {
+          "name": "Blush1",
+          "path": [
+            "Blush",
+            "Blush1"
+          ],
+          "isGroup": false,
+          "hidden": false,
+          "z": 22,
+          "left": 465,
+          "top": 422,
+          "width": 249,
+          "height": 103,
+          "file": "assets/halfbody/blush-blush1.png"
+        },
+        {
+          "name": "Blush2",
+          "path": [
+            "Blush",
+            "Blush2"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 23,
+          "left": 465,
+          "top": 421,
+          "width": 257,
+          "height": 104,
+          "file": "assets/halfbody/blush-blush2.png"
+        }
+      ]
+    },
+    {
+      "name": "Costume",
+      "path": [
+        "Costume"
+      ],
+      "isGroup": true,
+      "hidden": false,
+      "children": [
+        {
+          "name": "Seifuku 1",
+          "path": [
+            "Costume",
+            "Seifuku 1"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 24,
+          "left": 309,
+          "top": 572,
+          "width": 672,
+          "height": 928,
+          "file": "assets/halfbody/costume-seifuku-1.png"
+        },
+        {
+          "name": "Seifuku 2",
+          "path": [
+            "Costume",
+            "Seifuku 2"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 25,
+          "left": 309,
+          "top": 572,
+          "width": 672,
+          "height": 928,
+          "file": "assets/halfbody/costume-seifuku-2.png"
+        },
+        {
+          "name": "Summer Dress",
+          "path": [
+            "Costume",
+            "Summer Dress"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 26,
+          "left": 257,
+          "top": 599,
+          "width": 569,
+          "height": 901,
+          "file": "assets/halfbody/costume-summer-dress.png"
+        },
+        {
+          "name": "Swimsuit",
+          "path": [
+            "Costume",
+            "Swimsuit"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 27,
+          "left": 358,
+          "top": 597,
+          "width": 426,
+          "height": 775,
+          "file": "assets/halfbody/costume-swimsuit.png"
+        },
+        {
+          "name": "T-shirt 1",
+          "path": [
+            "Costume",
+            "T-shirt 1"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 28,
+          "left": 318,
+          "top": 601,
+          "width": 620,
+          "height": 859,
+          "file": "assets/halfbody/costume-t-shirt-1.png"
+        },
+        {
+          "name": "T-shirt 2",
+          "path": [
+            "Costume",
+            "T-shirt 2"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 29,
+          "left": 318,
+          "top": 601,
+          "width": 620,
+          "height": 859,
+          "file": "assets/halfbody/costume-t-shirt-2.png"
+        },
+        {
+          "name": "Winter 1",
+          "path": [
+            "Costume",
+            "Winter 1"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 30,
+          "left": 280,
+          "top": 525,
+          "width": 774,
+          "height": 975,
+          "file": "assets/halfbody/costume-winter-1.png"
+        },
+        {
+          "name": "Winter 2",
+          "path": [
+            "Costume",
+            "Winter 2"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 31,
+          "left": 280,
+          "top": 525,
+          "width": 774,
+          "height": 975,
+          "file": "assets/halfbody/costume-winter-2.png"
+        },
+        {
+          "name": "Pajamas 1",
+          "path": [
+            "Costume",
+            "Pajamas 1"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 32,
+          "left": 334,
+          "top": 589,
+          "width": 720,
+          "height": 911,
+          "file": "assets/halfbody/costume-pajamas-1.png"
+        },
+        {
+          "name": "Pajamas 2 Copy",
+          "path": [
+            "Costume",
+            "Pajamas 2 Copy"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 33,
+          "left": 334,
+          "top": 589,
+          "width": 720,
+          "height": 911,
+          "file": "assets/halfbody/costume-pajamas-2-copy.png"
+        },
+        {
+          "name": "Jacket",
+          "path": [
+            "Costume",
+            "Jacket"
+          ],
+          "isGroup": false,
+          "hidden": false,
+          "z": 34,
+          "left": 284,
+          "top": 550,
+          "width": 785,
+          "height": 950,
+          "file": "assets/halfbody/costume-jacket.png"
+        },
+        {
+          "name": "PE uniform 1",
+          "path": [
+            "Costume",
+            "PE uniform 1"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 35,
+          "left": 327,
+          "top": 589,
+          "width": 727,
+          "height": 911,
+          "file": "assets/halfbody/costume-pe-uniform-1.png"
+        },
+        {
+          "name": "PE uniform 2",
+          "path": [
+            "Costume",
+            "PE uniform 2"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 36,
+          "left": 327,
+          "top": 589,
+          "width": 727,
+          "height": 911,
+          "file": "assets/halfbody/costume-pe-uniform-2.png"
+        },
+        {
+          "name": "Towel 1",
+          "path": [
+            "Costume",
+            "Towel 1"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 37,
+          "left": 345,
+          "top": 721,
+          "width": 471,
+          "height": 742,
+          "file": "assets/halfbody/costume-towel-1.png"
+        },
+        {
+          "name": "Towel 2",
+          "path": [
+            "Costume",
+            "Towel 2"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 38,
+          "left": 345,
+          "top": 721,
+          "width": 471,
+          "height": 742,
+          "file": "assets/halfbody/costume-towel-2.png"
+        }
+      ]
+    },
+    {
+      "name": "Hair Front",
+      "path": [
+        "Hair Front"
+      ],
+      "isGroup": true,
+      "hidden": false,
+      "children": [
+        {
+          "name": "Style 1",
+          "path": [
+            "Hair Front",
+            "Style 1"
+          ],
+          "isGroup": true,
+          "hidden": false,
+          "children": [
+            {
+              "name": "Blonde",
+              "path": [
+                "Hair Front",
+                "Style 1",
+                "Blonde"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 39,
+              "left": 438,
+              "top": 185,
+              "width": 317,
+              "height": 373,
+              "file": "assets/halfbody/hair-front-style-1-blonde.png"
+            },
+            {
+              "name": "Silver",
+              "path": [
+                "Hair Front",
+                "Style 1",
+                "Silver"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 40,
+              "left": 438,
+              "top": 185,
+              "width": 317,
+              "height": 373,
+              "file": "assets/halfbody/hair-front-style-1-silver.png"
+            },
+            {
+              "name": "Brown",
+              "path": [
+                "Hair Front",
+                "Style 1",
+                "Brown"
+              ],
+              "isGroup": false,
+              "hidden": false,
+              "z": 41,
+              "left": 438,
+              "top": 185,
+              "width": 317,
+              "height": 373,
+              "file": "assets/halfbody/hair-front-style-1-brown.png"
+            },
+            {
+              "name": "Pink",
+              "path": [
+                "Hair Front",
+                "Style 1",
+                "Pink"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 42,
+              "left": 438,
+              "top": 185,
+              "width": 317,
+              "height": 373,
+              "file": "assets/halfbody/hair-front-style-1-pink.png"
+            },
+            {
+              "name": "Black",
+              "path": [
+                "Hair Front",
+                "Style 1",
+                "Black"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 43,
+              "left": 438,
+              "top": 185,
+              "width": 317,
+              "height": 373,
+              "file": "assets/halfbody/hair-front-style-1-black.png"
+            }
+          ]
+        },
+        {
+          "name": "Style2",
+          "path": [
+            "Hair Front",
+            "Style2"
+          ],
+          "isGroup": true,
+          "hidden": true,
+          "children": [
+            {
+              "name": "Blonde",
+              "path": [
+                "Hair Front",
+                "Style2",
+                "Blonde"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 44,
+              "left": 428,
+              "top": 185,
+              "width": 327,
+              "height": 307,
+              "file": "assets/halfbody/hair-front-style2-blonde.png"
+            },
+            {
+              "name": "Brown",
+              "path": [
+                "Hair Front",
+                "Style2",
+                "Brown"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 45,
+              "left": 428,
+              "top": 185,
+              "width": 327,
+              "height": 307,
+              "file": "assets/halfbody/hair-front-style2-brown.png"
+            },
+            {
+              "name": "Silver",
+              "path": [
+                "Hair Front",
+                "Style2",
+                "Silver"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 46,
+              "left": 428,
+              "top": 185,
+              "width": 327,
+              "height": 307,
+              "file": "assets/halfbody/hair-front-style2-silver.png"
+            },
+            {
+              "name": "Pink",
+              "path": [
+                "Hair Front",
+                "Style2",
+                "Pink"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 47,
+              "left": 428,
+              "top": 185,
+              "width": 327,
+              "height": 307,
+              "file": "assets/halfbody/hair-front-style2-pink.png"
+            },
+            {
+              "name": "Black",
+              "path": [
+                "Hair Front",
+                "Style2",
+                "Black"
+              ],
+              "isGroup": false,
+              "hidden": false,
+              "z": 48,
+              "left": 428,
+              "top": 185,
+              "width": 327,
+              "height": 307,
+              "file": "assets/halfbody/hair-front-style2-black.png"
+            }
+          ]
+        },
+        {
+          "name": "Style 3",
+          "path": [
+            "Hair Front",
+            "Style 3"
+          ],
+          "isGroup": true,
+          "hidden": true,
+          "children": [
+            {
+              "name": "BLonde",
+              "path": [
+                "Hair Front",
+                "Style 3",
+                "BLonde"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 49,
+              "left": 428,
+              "top": 185,
+              "width": 327,
+              "height": 323,
+              "file": "assets/halfbody/hair-front-style-3-blonde.png"
+            },
+            {
+              "name": "Brown",
+              "path": [
+                "Hair Front",
+                "Style 3",
+                "Brown"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 50,
+              "left": 428,
+              "top": 185,
+              "width": 327,
+              "height": 323,
+              "file": "assets/halfbody/hair-front-style-3-brown.png"
+            },
+            {
+              "name": "Silver",
+              "path": [
+                "Hair Front",
+                "Style 3",
+                "Silver"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 51,
+              "left": 428,
+              "top": 185,
+              "width": 327,
+              "height": 323,
+              "file": "assets/halfbody/hair-front-style-3-silver.png"
+            },
+            {
+              "name": "Pink",
+              "path": [
+                "Hair Front",
+                "Style 3",
+                "Pink"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 52,
+              "left": 428,
+              "top": 185,
+              "width": 327,
+              "height": 323,
+              "file": "assets/halfbody/hair-front-style-3-pink.png"
+            },
+            {
+              "name": "Black",
+              "path": [
+                "Hair Front",
+                "Style 3",
+                "Black"
+              ],
+              "isGroup": false,
+              "hidden": false,
+              "z": 53,
+              "left": 428,
+              "top": 185,
+              "width": 327,
+              "height": 323,
+              "file": "assets/halfbody/hair-front-style-3-black.png"
+            }
+          ]
+        },
+        {
+          "name": "Style 4",
+          "path": [
+            "Hair Front",
+            "Style 4"
+          ],
+          "isGroup": true,
+          "hidden": true,
+          "children": [
+            {
+              "name": "Blonde",
+              "path": [
+                "Hair Front",
+                "Style 4",
+                "Blonde"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 54,
+              "left": 438,
+              "top": 185,
+              "width": 317,
+              "height": 373,
+              "file": "assets/halfbody/hair-front-style-4-blonde.png"
+            },
+            {
+              "name": "Brown",
+              "path": [
+                "Hair Front",
+                "Style 4",
+                "Brown"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 55,
+              "left": 438,
+              "top": 185,
+              "width": 317,
+              "height": 373,
+              "file": "assets/halfbody/hair-front-style-4-brown.png"
+            },
+            {
+              "name": "Silver",
+              "path": [
+                "Hair Front",
+                "Style 4",
+                "Silver"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 56,
+              "left": 438,
+              "top": 185,
+              "width": 317,
+              "height": 373,
+              "file": "assets/halfbody/hair-front-style-4-silver.png"
+            },
+            {
+              "name": "Pink",
+              "path": [
+                "Hair Front",
+                "Style 4",
+                "Pink"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 57,
+              "left": 438,
+              "top": 185,
+              "width": 317,
+              "height": 373,
+              "file": "assets/halfbody/hair-front-style-4-pink.png"
+            },
+            {
+              "name": "Black",
+              "path": [
+                "Hair Front",
+                "Style 4",
+                "Black"
+              ],
+              "isGroup": false,
+              "hidden": false,
+              "z": 58,
+              "left": 438,
+              "top": 185,
+              "width": 317,
+              "height": 373,
+              "file": "assets/halfbody/hair-front-style-4-black.png"
+            }
+          ]
+        },
+        {
+          "name": "Style 5",
+          "path": [
+            "Hair Front",
+            "Style 5"
+          ],
+          "isGroup": true,
+          "hidden": true,
+          "children": [
+            {
+              "name": "Blonde",
+              "path": [
+                "Hair Front",
+                "Style 5",
+                "Blonde"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 59,
+              "left": 438,
+              "top": 185,
+              "width": 317,
+              "height": 373,
+              "file": "assets/halfbody/hair-front-style-5-blonde.png"
+            },
+            {
+              "name": "Brown",
+              "path": [
+                "Hair Front",
+                "Style 5",
+                "Brown"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 60,
+              "left": 438,
+              "top": 185,
+              "width": 317,
+              "height": 373,
+              "file": "assets/halfbody/hair-front-style-5-brown.png"
+            },
+            {
+              "name": "Silver",
+              "path": [
+                "Hair Front",
+                "Style 5",
+                "Silver"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 61,
+              "left": 438,
+              "top": 185,
+              "width": 317,
+              "height": 373,
+              "file": "assets/halfbody/hair-front-style-5-silver.png"
+            },
+            {
+              "name": "Pink",
+              "path": [
+                "Hair Front",
+                "Style 5",
+                "Pink"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 62,
+              "left": 438,
+              "top": 185,
+              "width": 317,
+              "height": 373,
+              "file": "assets/halfbody/hair-front-style-5-pink.png"
+            },
+            {
+              "name": "Black",
+              "path": [
+                "Hair Front",
+                "Style 5",
+                "Black"
+              ],
+              "isGroup": false,
+              "hidden": false,
+              "z": 63,
+              "left": 438,
+              "top": 185,
+              "width": 317,
+              "height": 373,
+              "file": "assets/halfbody/hair-front-style-5-black.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Expresssions",
+      "path": [
+        "Expresssions"
+      ],
+      "isGroup": true,
+      "hidden": false,
+      "children": [
+        {
+          "name": "Normal",
+          "path": [
+            "Expresssions",
+            "Normal"
+          ],
+          "isGroup": false,
+          "hidden": false,
+          "z": 64,
+          "left": 470,
+          "top": 348,
+          "width": 244,
+          "height": 174,
+          "file": "assets/halfbody/expresssions-normal.png"
+        },
+        {
+          "name": "Layer 16",
+          "path": [
+            "Expresssions",
+            "Layer 16"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 65,
+          "left": 505,
+          "top": 403,
+          "width": 180,
+          "height": 75,
+          "file": "assets/halfbody/expresssions-layer-16.png"
+        },
+        {
+          "name": "Smile 1",
+          "path": [
+            "Expresssions",
+            "Smile 1"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 66,
+          "left": 470,
+          "top": 348,
+          "width": 244,
+          "height": 172,
+          "file": "assets/halfbody/expresssions-smile-1.png"
+        },
+        {
+          "name": "Smile 2",
+          "path": [
+            "Expresssions",
+            "Smile 2"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 67,
+          "left": 470,
+          "top": 348,
+          "width": 244,
+          "height": 182,
+          "file": "assets/halfbody/expresssions-smile-2.png"
+        },
+        {
+          "name": "Smile 3",
+          "path": [
+            "Expresssions",
+            "Smile 3"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 68,
+          "left": 471,
+          "top": 349,
+          "width": 237,
+          "height": 171,
+          "file": "assets/halfbody/expresssions-smile-3.png"
+        },
+        {
+          "name": "Happy 1 ",
+          "path": [
+            "Expresssions",
+            "Happy 1 "
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 69,
+          "left": 471,
+          "top": 349,
+          "width": 237,
+          "height": 171,
+          "file": "assets/halfbody/expresssions-happy-1.png"
+        },
+        {
+          "name": "Happy 2",
+          "path": [
+            "Expresssions",
+            "Happy 2"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 70,
+          "left": 471,
+          "top": 349,
+          "width": 237,
+          "height": 181,
+          "file": "assets/halfbody/expresssions-happy-2.png"
+        },
+        {
+          "name": "Awkward",
+          "path": [
+            "Expresssions",
+            "Awkward"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 71,
+          "left": 437,
+          "top": 200,
+          "width": 261,
+          "height": 330,
+          "file": "assets/halfbody/expresssions-awkward.png"
+        },
+        {
+          "name": "Smug",
+          "path": [
+            "Expresssions",
+            "Smug"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 72,
+          "left": 459,
+          "top": 349,
+          "width": 251,
+          "height": 171,
+          "file": "assets/halfbody/expresssions-smug.png"
+        },
+        {
+          "name": "Sad",
+          "path": [
+            "Expresssions",
+            "Sad"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 73,
+          "left": 470,
+          "top": 365,
+          "width": 239,
+          "height": 155,
+          "file": "assets/halfbody/expresssions-sad.png"
+        },
+        {
+          "name": "Sad 2",
+          "path": [
+            "Expresssions",
+            "Sad 2"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 74,
+          "left": 471,
+          "top": 365,
+          "width": 238,
+          "height": 161,
+          "file": "assets/halfbody/expresssions-sad-2.png"
+        },
+        {
+          "name": "Annoyed",
+          "path": [
+            "Expresssions",
+            "Annoyed"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 75,
+          "left": 459,
+          "top": 349,
+          "width": 251,
+          "height": 178,
+          "file": "assets/halfbody/expresssions-annoyed.png"
+        },
+        {
+          "name": "Annoyed 2",
+          "path": [
+            "Expresssions",
+            "Annoyed 2"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 76,
+          "left": 459,
+          "top": 349,
+          "width": 251,
+          "height": 192,
+          "file": "assets/halfbody/expresssions-annoyed-2.png"
+        },
+        {
+          "name": "Surprised",
+          "path": [
+            "Expresssions",
+            "Surprised"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 77,
+          "left": 466,
+          "top": 337,
+          "width": 245,
+          "height": 204,
+          "file": "assets/halfbody/expresssions-surprised.png"
+        },
+        {
+          "name": "Surprise 2",
+          "path": [
+            "Expresssions",
+            "Surprise 2"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 78,
+          "left": 466,
+          "top": 337,
+          "width": 245,
+          "height": 204,
+          "file": "assets/halfbody/expresssions-surprise-2.png"
+        },
+        {
+          "name": "Angry",
+          "path": [
+            "Expresssions",
+            "Angry"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 79,
+          "left": 464,
+          "top": 349,
+          "width": 243,
+          "height": 197,
+          "file": "assets/halfbody/expresssions-angry.png"
+        },
+        {
+          "name": "Scared",
+          "path": [
+            "Expresssions",
+            "Scared"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 80,
+          "left": 471,
+          "top": 353,
+          "width": 236,
+          "height": 183,
+          "file": "assets/halfbody/expresssions-scared.png"
+        }
+      ]
+    },
+    {
+      "name": "Accessories",
+      "path": [
+        "Accessories"
+      ],
+      "isGroup": true,
+      "hidden": false,
+      "children": [
+        {
+          "name": "glasses",
+          "path": [
+            "Accessories",
+            "glasses"
+          ],
+          "isGroup": false,
+          "hidden": false,
+          "z": 81,
+          "left": 480,
+          "top": 428,
+          "width": 213,
+          "height": 65,
+          "file": "assets/halfbody/accessories-glasses.png"
+        }
+      ]
+    }
+  ]
+}

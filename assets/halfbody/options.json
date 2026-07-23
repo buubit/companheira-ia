@@ -1,0 +1,756 @@
+{
+  "canvas": {
+    "width": 1250,
+    "height": 1500
+  },
+  "baseBody": {
+    "file": "assets/halfbody/base-body.png",
+    "left": 282,
+    "top": 186,
+    "width": 766,
+    "height": 1317,
+    "z": 21
+  },
+  "hairStyles": [
+    {
+      "id": 1,
+      "label": "Style 1",
+      "behind": {
+        "Blonde": {
+          "file": "assets/halfbody/hair-behind-style-1-blonde.png",
+          "left": 407,
+          "top": 168,
+          "width": 395,
+          "height": 461,
+          "z": 1
+        },
+        "Brown": {
+          "file": "assets/halfbody/hair-behind-style-1-brown.png",
+          "left": 407,
+          "top": 168,
+          "width": 395,
+          "height": 461,
+          "z": 2
+        },
+        "Silver": {
+          "file": "assets/halfbody/hair-behind-style-1-silver.png",
+          "left": 407,
+          "top": 168,
+          "width": 395,
+          "height": 461,
+          "z": 3
+        },
+        "Pink": {
+          "file": "assets/halfbody/hair-behind-style-1-pink.png",
+          "left": 407,
+          "top": 168,
+          "width": 395,
+          "height": 461,
+          "z": 4
+        },
+        "Black": {
+          "file": "assets/halfbody/hair-behind-style-1-black.png",
+          "left": 407,
+          "top": 168,
+          "width": 395,
+          "height": 461,
+          "z": 5
+        }
+      },
+      "front": {
+        "Blonde": {
+          "file": "assets/halfbody/hair-front-style-1-blonde.png",
+          "left": 438,
+          "top": 185,
+          "width": 317,
+          "height": 373,
+          "z": 39
+        },
+        "Silver": {
+          "file": "assets/halfbody/hair-front-style-1-silver.png",
+          "left": 438,
+          "top": 185,
+          "width": 317,
+          "height": 373,
+          "z": 40
+        },
+        "Brown": {
+          "file": "assets/halfbody/hair-front-style-1-brown.png",
+          "left": 438,
+          "top": 185,
+          "width": 317,
+          "height": 373,
+          "z": 41
+        },
+        "Pink": {
+          "file": "assets/halfbody/hair-front-style-1-pink.png",
+          "left": 438,
+          "top": 185,
+          "width": 317,
+          "height": 373,
+          "z": 42
+        },
+        "Black": {
+          "file": "assets/halfbody/hair-front-style-1-black.png",
+          "left": 438,
+          "top": 185,
+          "width": 317,
+          "height": 373,
+          "z": 43
+        }
+      }
+    },
+    {
+      "id": 2,
+      "label": "Style 2",
+      "behind": {
+        "Blonde": {
+          "file": "assets/halfbody/hair-behind-style-2-blonde.png",
+          "left": 391,
+          "top": 168,
+          "width": 455,
+          "height": 882,
+          "z": 6
+        },
+        "Brown": {
+          "file": "assets/halfbody/hair-behind-style-2-brown.png",
+          "left": 391,
+          "top": 168,
+          "width": 455,
+          "height": 882,
+          "z": 7
+        },
+        "Silver": {
+          "file": "assets/halfbody/hair-behind-style-2-silver.png",
+          "left": 391,
+          "top": 168,
+          "width": 455,
+          "height": 882,
+          "z": 8
+        },
+        "Pink": {
+          "file": "assets/halfbody/hair-behind-style-2-pink.png",
+          "left": 391,
+          "top": 168,
+          "width": 455,
+          "height": 882,
+          "z": 9
+        },
+        "Black": {
+          "file": "assets/halfbody/hair-behind-style-2-black.png",
+          "left": 391,
+          "top": 168,
+          "width": 455,
+          "height": 882,
+          "z": 10
+        }
+      },
+      "front": {
+        "Blonde": {
+          "file": "assets/halfbody/hair-front-style2-blonde.png",
+          "left": 428,
+          "top": 185,
+          "width": 327,
+          "height": 307,
+          "z": 44
+        },
+        "Brown": {
+          "file": "assets/halfbody/hair-front-style2-brown.png",
+          "left": 428,
+          "top": 185,
+          "width": 327,
+          "height": 307,
+          "z": 45
+        },
+        "Silver": {
+          "file": "assets/halfbody/hair-front-style2-silver.png",
+          "left": 428,
+          "top": 185,
+          "width": 327,
+          "height": 307,
+          "z": 46
+        },
+        "Pink": {
+          "file": "assets/halfbody/hair-front-style2-pink.png",
+          "left": 428,
+          "top": 185,
+          "width": 327,
+          "height": 307,
+          "z": 47
+        },
+        "Black": {
+          "file": "assets/halfbody/hair-front-style2-black.png",
+          "left": 428,
+          "top": 185,
+          "width": 327,
+          "height": 307,
+          "z": 48
+        }
+      }
+    },
+    {
+      "id": 3,
+      "label": "Style 3",
+      "behind": {
+        "Blonde": {
+          "file": "assets/halfbody/hair-behind-style-3-blonde.png",
+          "left": 354,
+          "top": 176,
+          "width": 554,
+          "height": 440,
+          "z": 11
+        },
+        "Brown": {
+          "file": "assets/halfbody/hair-behind-style-3-brown.png",
+          "left": 354,
+          "top": 176,
+          "width": 554,
+          "height": 440,
+          "z": 12
+        },
+        "Silver": {
+          "file": "assets/halfbody/hair-behind-style-3-silver.png",
+          "left": 354,
+          "top": 176,
+          "width": 554,
+          "height": 440,
+          "z": 13
+        },
+        "Pink": {
+          "file": "assets/halfbody/hair-behind-style-3-pink.png",
+          "left": 354,
+          "top": 176,
+          "width": 554,
+          "height": 440,
+          "z": 14
+        },
+        "Black": {
+          "file": "assets/halfbody/hair-behind-style-3-black.png",
+          "left": 354,
+          "top": 176,
+          "width": 554,
+          "height": 440,
+          "z": 15
+        }
+      },
+      "front": {
+        "Blonde": {
+          "file": "assets/halfbody/hair-front-style-3-blonde.png",
+          "left": 428,
+          "top": 185,
+          "width": 327,
+          "height": 323,
+          "z": 49
+        },
+        "Brown": {
+          "file": "assets/halfbody/hair-front-style-3-brown.png",
+          "left": 428,
+          "top": 185,
+          "width": 327,
+          "height": 323,
+          "z": 50
+        },
+        "Silver": {
+          "file": "assets/halfbody/hair-front-style-3-silver.png",
+          "left": 428,
+          "top": 185,
+          "width": 327,
+          "height": 323,
+          "z": 51
+        },
+        "Pink": {
+          "file": "assets/halfbody/hair-front-style-3-pink.png",
+          "left": 428,
+          "top": 185,
+          "width": 327,
+          "height": 323,
+          "z": 52
+        },
+        "Black": {
+          "file": "assets/halfbody/hair-front-style-3-black.png",
+          "left": 428,
+          "top": 185,
+          "width": 327,
+          "height": 323,
+          "z": 53
+        }
+      }
+    },
+    {
+      "id": 4,
+      "label": "Style 4",
+      "behind": {
+        "Blonde": {
+          "file": "assets/halfbody/hair-behind-style-4-blonde.png",
+          "left": 435,
+          "top": 116,
+          "width": 547,
+          "height": 635,
+          "z": 16
+        },
+        "Brown": {
+          "file": "assets/halfbody/hair-behind-style-4-brown.png",
+          "left": 435,
+          "top": 116,
+          "width": 547,
+          "height": 635,
+          "z": 17
+        },
+        "Silver": {
+          "file": "assets/halfbody/hair-behind-style-4-silver.png",
+          "left": 435,
+          "top": 116,
+          "width": 547,
+          "height": 635,
+          "z": 18
+        },
+        "Pink": {
+          "file": "assets/halfbody/hair-behind-style-4-pink.png",
+          "left": 435,
+          "top": 116,
+          "width": 547,
+          "height": 635,
+          "z": 19
+        },
+        "Black": {
+          "file": "assets/halfbody/hair-behind-style-4-black.png",
+          "left": 435,
+          "top": 116,
+          "width": 547,
+          "height": 635,
+          "z": 20
+        }
+      },
+      "front": {
+        "Blonde": {
+          "file": "assets/halfbody/hair-front-style-4-blonde.png",
+          "left": 438,
+          "top": 185,
+          "width": 317,
+          "height": 373,
+          "z": 54
+        },
+        "Brown": {
+          "file": "assets/halfbody/hair-front-style-4-brown.png",
+          "left": 438,
+          "top": 185,
+          "width": 317,
+          "height": 373,
+          "z": 55
+        },
+        "Silver": {
+          "file": "assets/halfbody/hair-front-style-4-silver.png",
+          "left": 438,
+          "top": 185,
+          "width": 317,
+          "height": 373,
+          "z": 56
+        },
+        "Pink": {
+          "file": "assets/halfbody/hair-front-style-4-pink.png",
+          "left": 438,
+          "top": 185,
+          "width": 317,
+          "height": 373,
+          "z": 57
+        },
+        "Black": {
+          "file": "assets/halfbody/hair-front-style-4-black.png",
+          "left": 438,
+          "top": 185,
+          "width": 317,
+          "height": 373,
+          "z": 58
+        }
+      }
+    },
+    {
+      "id": 5,
+      "label": "Style 5",
+      "behind": null,
+      "front": {
+        "Blonde": {
+          "file": "assets/halfbody/hair-front-style-5-blonde.png",
+          "left": 438,
+          "top": 185,
+          "width": 317,
+          "height": 373,
+          "z": 59
+        },
+        "Brown": {
+          "file": "assets/halfbody/hair-front-style-5-brown.png",
+          "left": 438,
+          "top": 185,
+          "width": 317,
+          "height": 373,
+          "z": 60
+        },
+        "Silver": {
+          "file": "assets/halfbody/hair-front-style-5-silver.png",
+          "left": 438,
+          "top": 185,
+          "width": 317,
+          "height": 373,
+          "z": 61
+        },
+        "Pink": {
+          "file": "assets/halfbody/hair-front-style-5-pink.png",
+          "left": 438,
+          "top": 185,
+          "width": 317,
+          "height": 373,
+          "z": 62
+        },
+        "Black": {
+          "file": "assets/halfbody/hair-front-style-5-black.png",
+          "left": 438,
+          "top": 185,
+          "width": 317,
+          "height": 373,
+          "z": 63
+        }
+      }
+    }
+  ],
+  "costumes": [
+    {
+      "id": "seifuku-1",
+      "label": "Seifuku 1",
+      "file": "assets/halfbody/costume-seifuku-1.png",
+      "left": 309,
+      "top": 572,
+      "width": 672,
+      "height": 928,
+      "z": 24
+    },
+    {
+      "id": "seifuku-2",
+      "label": "Seifuku 2",
+      "file": "assets/halfbody/costume-seifuku-2.png",
+      "left": 309,
+      "top": 572,
+      "width": 672,
+      "height": 928,
+      "z": 25
+    },
+    {
+      "id": "summer-dress",
+      "label": "Summer Dress",
+      "file": "assets/halfbody/costume-summer-dress.png",
+      "left": 257,
+      "top": 599,
+      "width": 569,
+      "height": 901,
+      "z": 26
+    },
+    {
+      "id": "swimsuit",
+      "label": "Swimsuit",
+      "file": "assets/halfbody/costume-swimsuit.png",
+      "left": 358,
+      "top": 597,
+      "width": 426,
+      "height": 775,
+      "z": 27
+    },
+    {
+      "id": "t-shirt-1",
+      "label": "T-shirt 1",
+      "file": "assets/halfbody/costume-t-shirt-1.png",
+      "left": 318,
+      "top": 601,
+      "width": 620,
+      "height": 859,
+      "z": 28
+    },
+    {
+      "id": "t-shirt-2",
+      "label": "T-shirt 2",
+      "file": "assets/halfbody/costume-t-shirt-2.png",
+      "left": 318,
+      "top": 601,
+      "width": 620,
+      "height": 859,
+      "z": 29
+    },
+    {
+      "id": "winter-1",
+      "label": "Winter 1",
+      "file": "assets/halfbody/costume-winter-1.png",
+      "left": 280,
+      "top": 525,
+      "width": 774,
+      "height": 975,
+      "z": 30
+    },
+    {
+      "id": "winter-2",
+      "label": "Winter 2",
+      "file": "assets/halfbody/costume-winter-2.png",
+      "left": 280,
+      "top": 525,
+      "width": 774,
+      "height": 975,
+      "z": 31
+    },
+    {
+      "id": "pajamas-1",
+      "label": "Pajamas 1",
+      "file": "assets/halfbody/costume-pajamas-1.png",
+      "left": 334,
+      "top": 589,
+      "width": 720,
+      "height": 911,
+      "z": 32
+    },
+    {
+      "id": "pajamas-2-copy",
+      "label": "Pajamas 2 Copy",
+      "file": "assets/halfbody/costume-pajamas-2-copy.png",
+      "left": 334,
+      "top": 589,
+      "width": 720,
+      "height": 911,
+      "z": 33
+    },
+    {
+      "id": "jacket",
+      "label": "Jacket",
+      "file": "assets/halfbody/costume-jacket.png",
+      "left": 284,
+      "top": 550,
+      "width": 785,
+      "height": 950,
+      "z": 34
+    },
+    {
+      "id": "pe-uniform-1",
+      "label": "PE uniform 1",
+      "file": "assets/halfbody/costume-pe-uniform-1.png",
+      "left": 327,
+      "top": 589,
+      "width": 727,
+      "height": 911,
+      "z": 35
+    },
+    {
+      "id": "pe-uniform-2",
+      "label": "PE uniform 2",
+      "file": "assets/halfbody/costume-pe-uniform-2.png",
+      "left": 327,
+      "top": 589,
+      "width": 727,
+      "height": 911,
+      "z": 36
+    },
+    {
+      "id": "towel-1",
+      "label": "Towel 1",
+      "file": "assets/halfbody/costume-towel-1.png",
+      "left": 345,
+      "top": 721,
+      "width": 471,
+      "height": 742,
+      "z": 37
+    },
+    {
+      "id": "towel-2",
+      "label": "Towel 2",
+      "file": "assets/halfbody/costume-towel-2.png",
+      "left": 345,
+      "top": 721,
+      "width": 471,
+      "height": 742,
+      "z": 38
+    }
+  ],
+  "expressions": {
+    "normal": {
+      "label": "Normal",
+      "file": "assets/halfbody/expresssions-normal.png",
+      "left": 470,
+      "top": 348,
+      "width": 244,
+      "height": 174,
+      "z": 64
+    },
+    "layer-16": {
+      "label": "Layer 16",
+      "file": "assets/halfbody/expresssions-layer-16.png",
+      "left": 505,
+      "top": 403,
+      "width": 180,
+      "height": 75,
+      "z": 65
+    },
+    "smile-1": {
+      "label": "Smile 1",
+      "file": "assets/halfbody/expresssions-smile-1.png",
+      "left": 470,
+      "top": 348,
+      "width": 244,
+      "height": 172,
+      "z": 66
+    },
+    "smile-2": {
+      "label": "Smile 2",
+      "file": "assets/halfbody/expresssions-smile-2.png",
+      "left": 470,
+      "top": 348,
+      "width": 244,
+      "height": 182,
+      "z": 67
+    },
+    "smile-3": {
+      "label": "Smile 3",
+      "file": "assets/halfbody/expresssions-smile-3.png",
+      "left": 471,
+      "top": 349,
+      "width": 237,
+      "height": 171,
+      "z": 68
+    },
+    "happy-1": {
+      "label": "Happy 1",
+      "file": "assets/halfbody/expresssions-happy-1.png",
+      "left": 471,
+      "top": 349,
+      "width": 237,
+      "height": 171,
+      "z": 69
+    },
+    "happy-2": {
+      "label": "Happy 2",
+      "file": "assets/halfbody/expresssions-happy-2.png",
+      "left": 471,
+      "top": 349,
+      "width": 237,
+      "height": 181,
+      "z": 70
+    },
+    "awkward": {
+      "label": "Awkward",
+      "file": "assets/halfbody/expresssions-awkward.png",
+      "left": 437,
+      "top": 200,
+      "width": 261,
+      "height": 330,
+      "z": 71
+    },
+    "smug": {
+      "label": "Smug",
+      "file": "assets/halfbody/expresssions-smug.png",
+      "left": 459,
+      "top": 349,
+      "width": 251,
+      "height": 171,
+      "z": 72
+    },
+    "sad": {
+      "label": "Sad",
+      "file": "assets/halfbody/expresssions-sad.png",
+      "left": 470,
+      "top": 365,
+      "width": 239,
+      "height": 155,
+      "z": 73
+    },
+    "sad-2": {
+      "label": "Sad 2",
+      "file": "assets/halfbody/expresssions-sad-2.png",
+      "left": 471,
+      "top": 365,
+      "width": 238,
+      "height": 161,
+      "z": 74
+    },
+    "annoyed": {
+      "label": "Annoyed",
+      "file": "assets/halfbody/expresssions-annoyed.png",
+      "left": 459,
+      "top": 349,
+      "width": 251,
+      "height": 178,
+      "z": 75
+    },
+    "annoyed-2": {
+      "label": "Annoyed 2",
+      "file": "assets/halfbody/expresssions-annoyed-2.png",
+      "left": 459,
+      "top": 349,
+      "width": 251,
+      "height": 192,
+      "z": 76
+    },
+    "surprised": {
+      "label": "Surprised",
+      "file": "assets/halfbody/expresssions-surprised.png",
+      "left": 466,
+      "top": 337,
+      "width": 245,
+      "height": 204,
+      "z": 77
+    },
+    "surprise-2": {
+      "label": "Surprise 2",
+      "file": "assets/halfbody/expresssions-surprise-2.png",
+      "left": 466,
+      "top": 337,
+      "width": 245,
+      "height": 204,
+      "z": 78
+    },
+    "angry": {
+      "label": "Angry",
+      "file": "assets/halfbody/expresssions-angry.png",
+      "left": 464,
+      "top": 349,
+      "width": 243,
+      "height": 197,
+      "z": 79
+    },
+    "scared": {
+      "label": "Scared",
+      "file": "assets/halfbody/expresssions-scared.png",
+      "left": 471,
+      "top": 353,
+      "width": 236,
+      "height": 183,
+      "z": 80
+    }
+  },
+  "blushes": [
+    {
+      "id": "blush1",
+      "label": "Blush1",
+      "file": "assets/halfbody/blush-blush1.png",
+      "left": 465,
+      "top": 422,
+      "width": 249,
+      "height": 103,
+      "z": 22
+    },
+    {
+      "id": "blush2",
+      "label": "Blush2",
+      "file": "assets/halfbody/blush-blush2.png",
+      "left": 465,
+      "top": 421,
+      "width": 257,
+      "height": 104,
+      "z": 23
+    }
+  ],
+  "accessories": [
+    {
+      "id": "glasses",
+      "label": "glasses",
+      "file": "assets/halfbody/accessories-glasses.png",
+      "left": 480,
+      "top": 428,
+      "width": 213,
+      "height": 65,
+      "z": 81
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "canvas": {
+    "width": 1011,
+    "height": 1145
+  },
+  "baseBody": {
+    "file": "assets/fullbody/base-body.png",
+    "left": 202,
+    "top": 182,
+    "width": 590,
+    "height": 1004,
+    "z": 25
+  },
+  "hairStyles": [
+    {
+      "id": "bob",
+      "label": "Short Bob",
+      "behind": {
+        "Blondie": {
+          "file": "assets/fullbody/hair-behind-short-bob-blondie.png",
+          "left": 238,
+          "top": 322,
+          "width": 513,
+          "height": 400,
+          "z": 2
+        },
+        "Silver": {
+          "file": "assets/fullbody/hair-behind-short-bob-silver.png",
+          "left": 238,
+          "top": 322,
+          "width": 513,
+          "height": 400,
+          "z": 3
+        },
+        "Pink": {
+          "file": "assets/fullbody/hair-behind-short-bob-pink.png",
+          "left": 238,
+          "top": 322,
+          "width": 513,
+          "height": 400,
+          "z": 4
+        },
+        "Brown": {
+          "file": "assets/fullbody/hair-behind-short-bob-brown.png",
+          "left": 238,
+          "top": 322,
+          "width": 513,
+          "height": 400,
+          "z": 5
+        }
+      },
+      "front": {
+        "Blondie": {
+          "file": "assets/fullbody/hair-front-short-bob-blondie.png",
+          "left": 187,
+          "top": 117,
+          "width": 629,
+          "height": 620,
+          "z": 37
+        },
+        "Silver": {
+          "file": "assets/fullbody/hair-front-short-bob-silver.png",
+          "left": 187,
+          "top": 117,
+          "width": 629,
+          "height": 620,
+          "z": 38
+        },
+        "Pink": {
+          "file": "assets/fullbody/hair-front-short-bob-pink.png",
+          "left": 187,
+          "top": 117,
+          "width": 629,
+          "height": 620,
+          "z": 39
+        },
+        "Brown": {
+          "file": "assets/fullbody/hair-front-short-bob-brown.png",
+          "left": 187,
+          "top": 117,
+          "width": 629,
+          "height": 620,
+          "z": 40
+        },
+        "Dark": {
+          "file": "assets/fullbody/hair-front-short-bob-dark.png",
+          "left": 187,
+          "top": 117,
+          "width": 629,
+          "height": 620,
+          "z": 41
+        }
+      }
+    },
+    {
+      "id": "long",
+      "label": "Long Hair / Hime Cut",
+      "behind": {
+        "Blondie": {
+          "file": "assets/fullbody/hair-behind-long-hair-hime-cut-blondie.png",
+          "left": 64,
+          "top": 129,
+          "width": 834,
+          "height": 1019,
+          "z": 10
+        },
+        "Silver": {
+          "file": "assets/fullbody/hair-behind-long-hair-hime-cut-silver.png",
+          "left": 64,
+          "top": 129,
+          "width": 834,
+          "height": 1019,
+          "z": 11
+        },
+        "Pink": {
+          "file": "assets/fullbody/hair-behind-long-hair-hime-cut-pink.png",
+          "left": 64,
+          "top": 129,
+          "width": 834,
+          "height": 1019,
+          "z": 12
+        },
+        "Brown": {
+          "file": "assets/fullbody/hair-behind-long-hair-hime-cut-brown.png",
+          "left": 64,
+          "top": 129,
+          "width": 834,
+          "height": 1019,
+          "z": 13
+        },
+        "Dark": {
+          "file": "assets/fullbody/hair-behind-long-hair-hime-cut-dark.png",
+          "left": 64,
+          "top": 129,
+          "width": 834,
+          "height": 1019,
+          "z": 14
+        }
+      },
+      "front": {
+        "Blondie": {
+          "file": "assets/fullbody/hair-front-hime-cut-blondie.png",
+          "left": 288,
+          "top": 168,
+          "width": 427,
+          "height": 752,
+          "z": 42
+        },
+        "Silver": {
+          "file": "assets/fullbody/hair-front-hime-cut-silver.png",
+          "left": 288,
+          "top": 168,
+          "width": 427,
+          "height": 752,
+          "z": 43
+        },
+        "Pink": {
+          "file": "assets/fullbody/hair-front-hime-cut-pink.png",
+          "left": 288,
+          "top": 168,
+          "width": 427,
+          "height": 752,
+          "z": 44
+        },
+        "Brown": {
+          "file": "assets/fullbody/hair-front-hime-cut-brown.png",
+          "left": 288,
+          "top": 168,
+          "width": 427,
+          "height": 752,
+          "z": 45
+        },
+        "Dark": {
+          "file": "assets/fullbody/hair-front-hime-cut-dark.png",
+          "left": 288,
+          "top": 168,
+          "width": 427,
+          "height": 752,
+          "z": 46
+        }
+      }
+    },
+    {
+      "id": "twin",
+      "label": "Twin Tail",
+      "behind": {
+        "Blondie": {
+          "file": "assets/fullbody/hair-behind-twin-tail-blondie.png",
+          "left": 68,
+          "top": 129,
+          "width": 822,
+          "height": 1019,
+          "z": 15
+        },
+        "Silver": {
+          "file": "assets/fullbody/hair-behind-twin-tail-silver.png",
+          "left": 68,
+          "top": 129,
+          "width": 822,
+          "height": 1019,
+          "z": 16
+        },
+        "Pink": {
+          "file": "assets/fullbody/hair-behind-twin-tail-pink.png",
+          "left": 68,
+          "top": 129,
+          "width": 822,
+          "height": 1019,
+          "z": 17
+        },
+        "Brown": {
+          "file": "assets/fullbody/hair-behind-twin-tail-brown.png",
+          "left": 68,
+          "top": 129,
+          "width": 822,
+          "height": 1019,
+          "z": 18
+        },
+        "Dark": {
+          "file": "assets/fullbody/hair-behind-twin-tail-dark.png",
+          "left": 68,
+          "top": 129,
+          "width": 822,
+          "height": 1019,
+          "z": 19
+        }
+      },
+      "front": {
+        "Blond": {
+          "file": "assets/fullbody/hair-front-twin-tail-short-hair-blond.png",
+          "left": 288,
+          "top": 168,
+          "width": 427,
+          "height": 541,
+          "z": 52
+        },
+        "Silver": {
+          "file": "assets/fullbody/hair-front-twin-tail-short-hair-silver.png",
+          "left": 288,
+          "top": 168,
+          "width": 427,
+          "height": 541,
+          "z": 53
+        },
+        "Pink": {
+          "file": "assets/fullbody/hair-front-twin-tail-short-hair-pink.png",
+          "left": 288,
+          "top": 168,
+          "width": 427,
+          "height": 541,
+          "z": 54
+        },
+        "Brown": {
+          "file": "assets/fullbody/hair-front-twin-tail-short-hair-brown.png",
+          "left": 288,
+          "top": 168,
+          "width": 427,
+          "height": 541,
+          "z": 55
+        },
+        "Dark": {
+          "file": "assets/fullbody/hair-front-twin-tail-short-hair-dark.png",
+          "left": 288,
+          "top": 168,
+          "width": 427,
+          "height": 541,
+          "z": 56
+        }
+      }
+    }
+  ],
+  "costumes": [
+    {
+      "id": "seifuku-1",
+      "label": "seifuku 1",
+      "file": "assets/fullbody/costume-seifuku-1.png",
+      "left": 183,
+      "top": 714,
+      "width": 627,
+      "height": 431,
+      "z": 28
+    },
+    {
+      "id": "seifuku-2",
+      "label": "seifuku 2",
+      "file": "assets/fullbody/costume-seifuku-2.png",
+      "left": 183,
+      "top": 714,
+      "width": 627,
+      "height": 431,
+      "z": 29
+    },
+    {
+      "id": "summer-dress",
+      "label": "Summer Dress",
+      "file": "assets/fullbody/costume-summer-dress.png",
+      "left": 264,
+      "top": 750,
+      "width": 467,
+      "height": 397,
+      "z": 30
+    },
+    {
+      "id": "towel",
+      "label": "Towel",
+      "file": "assets/fullbody/costume-towel.png",
+      "left": 264,
+      "top": 914,
+      "width": 467,
+      "height": 233,
+      "z": 31
+    },
+    {
+      "id": "sswimsuit",
+      "label": "Sswimsuit",
+      "file": "assets/fullbody/costume-sswimsuit.png",
+      "left": 263,
+      "top": 730,
+      "width": 468,
+      "height": 417,
+      "z": 32
+    },
+    {
+      "id": "hoodie-1",
+      "label": "Hoodie 1",
+      "file": "assets/fullbody/costume-hoodie-1.png",
+      "left": 199,
+      "top": 693,
+      "width": 596,
+      "height": 452,
+      "z": 33
+    },
+    {
+      "id": "pe-uniform",
+      "label": "PE uniform",
+      "file": "assets/fullbody/costume-pe-uniform.png",
+      "left": 199,
+      "top": 665,
+      "width": 596,
+      "height": 480,
+      "z": 34
+    },
+    {
+      "id": "winter-outfit",
+      "label": "Winter outfit",
+      "file": "assets/fullbody/costume-winter-outfit.png",
+      "left": 199,
+      "top": 666,
+      "width": 596,
+      "height": 495,
+      "z": 35
+    },
+    {
+      "id": "pajama",
+      "label": "Pajama",
+      "file": "assets/fullbody/costume-pajama.png",
+      "left": 199,
+      "top": 710,
+      "width": 596,
+      "height": 435,
+      "z": 36
+    }
+  ],
+  "expressions": {
+    "smile": {
+      "label": "Smile",
+      "file": "assets/fullbody/expression-smile.png",
+      "left": 342,
+      "top": 408,
+      "width": 317,
+      "height": 209,
+      "z": 57
+    },
+    "shocked": {
+      "label": "Shocked",
+      "file": "assets/fullbody/expression-shocked.png",
+      "left": 333,
+      "top": 359,
+      "width": 334,
+      "height": 282,
+      "z": 58
+    },
+    "normal": {
+      "label": "normal",
+      "file": "assets/fullbody/expression-normal.png",
+      "left": 342,
+      "top": 408,
+      "width": 317,
+      "height": 214,
+      "z": 59
+    },
+    "delighted": {
+      "label": "Delighted",
+      "file": "assets/fullbody/expression-delighted.png",
+      "left": 342,
+      "top": 408,
+      "width": 317,
+      "height": 241,
+      "z": 60
+    },
+    "sad": {
+      "label": "Sad",
+      "file": "assets/fullbody/expression-sad.png",
+      "left": 340,
+      "top": 394,
+      "width": 320,
+      "height": 222,
+      "z": 61
+    },
+    "angry": {
+      "label": "Angry",
+      "file": "assets/fullbody/expression-angry.png",
+      "left": 346,
+      "top": 388,
+      "width": 308,
+      "height": 272,
+      "z": 62
+    },
+    "smug": {
+      "label": "Smug",
+      "file": "assets/fullbody/expression-smug.png",
+      "left": 338,
+      "top": 403,
+      "width": 323,
+      "height": 205,
+      "z": 63
+    },
+    "annoyed": {
+      "label": "Annoyed",
+      "file": "assets/fullbody/expression-annoyed.png",
+      "left": 338,
+      "top": 403,
+      "width": 323,
+      "height": 211,
+      "z": 64
+    },
+    "sleepy": {
+      "label": "Sleepy",
+      "file": "assets/fullbody/expression-sleepy.png",
+      "left": 345,
+      "top": 408,
+      "width": 309,
+      "height": 215,
+      "z": 65
+    },
+    "smile-2": {
+      "label": "Smile 2",
+      "file": "assets/fullbody/expression-smile-2.png",
+      "left": 345,
+      "top": 408,
+      "width": 309,
+      "height": 209,
+      "z": 66
+    },
+    "laugh": {
+      "label": "Laugh",
+      "file": "assets/fullbody/expression-laugh.png",
+      "left": 345,
+      "top": 408,
+      "width": 309,
+      "height": 241,
+      "z": 67
+    }
+  },
+  "blushes": [
+    {
+      "id": "1",
+      "label": "1",
+      "file": "assets/fullbody/blush-1.png",
+      "left": 307,
+      "top": 481,
+      "width": 403,
+      "height": 144,
+      "z": 26
+    },
+    {
+      "id": "2",
+      "label": "2",
+      "file": "assets/fullbody/blush-2.png",
+      "left": 307,
+      "top": 469,
+      "width": 403,
+      "height": 166,
+      "z": 27
+    }
+  ]
+}

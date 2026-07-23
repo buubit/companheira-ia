@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sua Companheira Perfeita</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- WELCOME -->
+<section id="screen-welcome" class="screen active">
+  <div class="panel narrow center">
+    <h1>Encontre sua companheira perfeita</h1>
+    <p class="muted">Responda algumas perguntas rápidas e nós criamos, na hora, uma personagem única — visual e personalidade — para você conversar.</p>
+    <button class="btn primary" id="btn-start">Começar</button>
+    <button class="btn ghost" id="btn-continue" style="display:none">Continuar conversa existente</button>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section id="screen-quiz" class="screen">
+  <div class="panel narrow">
+    <div class="progress"><div class="progress-bar" id="quiz-progress"></div></div>
+    <div id="quiz-step"></div>
+    <div class="quiz-nav">
+      <button class="btn ghost" id="btn-back">Voltar</button>
+      <button class="btn primary" id="btn-next">Próximo</button>
+    </div>
+  </div>
+</section>
+
+<!-- GENERATING -->
+<section id="screen-generating" class="screen">
+  <div class="panel narrow center">
+    <div class="spinner"></div>
+    <h2 id="generating-text">Criando sua companheira perfeita…</h2>
+  </div>
+</section>
+
+<!-- REVEAL -->
+<section id="screen-reveal" class="screen">
+  <div class="panel reveal-panel center">
+    <h2 id="reveal-name"></h2>
+    <p class="muted" id="reveal-trait"></p>
+    <div id="reveal-figure" class="figure-fullbody"></div>
+    <button class="btn primary" id="btn-chat">Conversar com ela</button>
+    <button class="btn ghost" id="btn-redo">Gerar outra</button>
+  </div>
+</section>
+
+<!-- CHAT (black background) -->
+<section id="screen-chat" class="screen">
+  <div class="chat-wrap">
+    <div class="chat-portrait">
+      <div id="chat-figure" class="figure-halfbody"></div>
+    </div>
+    <div class="chat-panel">
+      <div class="chat-header">
+        <span id="chat-name">—</span>
+        <button class="btn ghost small" id="btn-restart">Nova companheira</button>
+      </div>
+      <div class="chat-messages" id="chat-messages"></div>
+      <div class="typing-indicator" id="typing-indicator" style="display:none">
+        <span id="typing-name"></span> está digitando<span class="dots"><span>.</span><span>.</span><span>.</span></span>
+      </div>
+      <form class="chat-input-row" id="chat-form">
+        <input type="text" id="chat-input" placeholder="Digite sua mensagem…" autocomplete="off" maxlength="500">
+        <button type="submit" class="btn primary">Enviar</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<script src="js/personalities.js"></script>
+<script src="js/compositor.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

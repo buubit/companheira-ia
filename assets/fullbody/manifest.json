@@ -1,0 +1,1309 @@
+{
+  "canvas": {
+    "width": 1011,
+    "height": 1145
+  },
+  "tree": [
+    {
+      "name": "Paper",
+      "path": [
+        "Paper"
+      ],
+      "isGroup": false,
+      "hidden": true,
+      "z": 0,
+      "left": 0,
+      "top": 0,
+      "width": 1011,
+      "height": 1145,
+      "file": "assets/fullbody/paper.png"
+    },
+    {
+      "name": "Hair behind",
+      "path": [
+        "Hair behind"
+      ],
+      "isGroup": true,
+      "hidden": false,
+      "children": [
+        {
+          "name": "Short Bob",
+          "path": [
+            "Hair behind",
+            "Short Bob"
+          ],
+          "isGroup": true,
+          "hidden": true,
+          "children": [
+            {
+              "name": "Blondie",
+              "path": [
+                "Hair behind",
+                "Short Bob",
+                "Blondie"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 2,
+              "left": 238,
+              "top": 322,
+              "width": 513,
+              "height": 400,
+              "file": "assets/fullbody/hair-behind-short-bob-blondie.png"
+            },
+            {
+              "name": "Silver",
+              "path": [
+                "Hair behind",
+                "Short Bob",
+                "Silver"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 3,
+              "left": 238,
+              "top": 322,
+              "width": 513,
+              "height": 400,
+              "file": "assets/fullbody/hair-behind-short-bob-silver.png"
+            },
+            {
+              "name": "Pink",
+              "path": [
+                "Hair behind",
+                "Short Bob",
+                "Pink"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 4,
+              "left": 238,
+              "top": 322,
+              "width": 513,
+              "height": 400,
+              "file": "assets/fullbody/hair-behind-short-bob-pink.png"
+            },
+            {
+              "name": "Brown",
+              "path": [
+                "Hair behind",
+                "Short Bob",
+                "Brown"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 5,
+              "left": 238,
+              "top": 322,
+              "width": 513,
+              "height": 400,
+              "file": "assets/fullbody/hair-behind-short-bob-brown.png"
+            },
+            {
+              "name": "Dark",
+              "path": [
+                "Hair behind",
+                "Short Bob",
+                "Dark"
+              ],
+              "isGroup": true,
+              "hidden": false,
+              "children": [
+                {
+                  "name": "Folder 3 Copy",
+                  "path": [
+                    "Hair behind",
+                    "Short Bob",
+                    "Dark",
+                    "Folder 3 Copy"
+                  ],
+                  "isGroup": true,
+                  "hidden": false,
+                  "children": [
+                    {
+                      "name": "Layer 10 Copy",
+                      "path": [
+                        "Hair behind",
+                        "Short Bob",
+                        "Dark",
+                        "Folder 3 Copy",
+                        "Layer 10 Copy"
+                      ],
+                      "isGroup": false,
+                      "hidden": false,
+                      "z": 6,
+                      "left": 238,
+                      "top": 323,
+                      "width": 512,
+                      "height": 398,
+                      "file": "assets/fullbody/hair-behind-short-bob-dark-folder-3-copy-layer-10-copy.png"
+                    },
+                    {
+                      "name": "Layer 19 Copy",
+                      "path": [
+                        "Hair behind",
+                        "Short Bob",
+                        "Dark",
+                        "Folder 3 Copy",
+                        "Layer 19 Copy"
+                      ],
+                      "isGroup": false,
+                      "hidden": false,
+                      "z": 7,
+                      "left": 78,
+                      "top": 296,
+                      "width": 749,
+                      "height": 624,
+                      "file": "assets/fullbody/hair-behind-short-bob-dark-folder-3-copy-layer-19-copy.png"
+                    },
+                    {
+                      "name": "Layer 20 Copy",
+                      "path": [
+                        "Hair behind",
+                        "Short Bob",
+                        "Dark",
+                        "Folder 3 Copy",
+                        "Layer 20 Copy"
+                      ],
+                      "isGroup": false,
+                      "hidden": false,
+                      "z": 8,
+                      "left": 128,
+                      "top": 271,
+                      "width": 724,
+                      "height": 508,
+                      "file": "assets/fullbody/hair-behind-short-bob-dark-folder-3-copy-layer-20-copy.png"
+                    }
+                  ]
+                },
+                {
+                  "name": "Layer 11 Copy",
+                  "path": [
+                    "Hair behind",
+                    "Short Bob",
+                    "Dark",
+                    "Layer 11 Copy"
+                  ],
+                  "isGroup": false,
+                  "hidden": false,
+                  "z": 9,
+                  "left": 238,
+                  "top": 322,
+                  "width": 513,
+                  "height": 400,
+                  "file": "assets/fullbody/hair-behind-short-bob-dark-layer-11-copy.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Long Hair / Hime Cut",
+          "path": [
+            "Hair behind",
+            "Long Hair / Hime Cut"
+          ],
+          "isGroup": true,
+          "hidden": true,
+          "children": [
+            {
+              "name": "Blondie",
+              "path": [
+                "Hair behind",
+                "Long Hair / Hime Cut",
+                "Blondie"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 10,
+              "left": 64,
+              "top": 129,
+              "width": 834,
+              "height": 1019,
+              "file": "assets/fullbody/hair-behind-long-hair-hime-cut-blondie.png"
+            },
+            {
+              "name": "Silver",
+              "path": [
+                "Hair behind",
+                "Long Hair / Hime Cut",
+                "Silver"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 11,
+              "left": 64,
+              "top": 129,
+              "width": 834,
+              "height": 1019,
+              "file": "assets/fullbody/hair-behind-long-hair-hime-cut-silver.png"
+            },
+            {
+              "name": "Pink",
+              "path": [
+                "Hair behind",
+                "Long Hair / Hime Cut",
+                "Pink"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 12,
+              "left": 64,
+              "top": 129,
+              "width": 834,
+              "height": 1019,
+              "file": "assets/fullbody/hair-behind-long-hair-hime-cut-pink.png"
+            },
+            {
+              "name": "Brown",
+              "path": [
+                "Hair behind",
+                "Long Hair / Hime Cut",
+                "Brown"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 13,
+              "left": 64,
+              "top": 129,
+              "width": 834,
+              "height": 1019,
+              "file": "assets/fullbody/hair-behind-long-hair-hime-cut-brown.png"
+            },
+            {
+              "name": "Dark",
+              "path": [
+                "Hair behind",
+                "Long Hair / Hime Cut",
+                "Dark"
+              ],
+              "isGroup": false,
+              "hidden": false,
+              "z": 14,
+              "left": 64,
+              "top": 129,
+              "width": 834,
+              "height": 1019,
+              "file": "assets/fullbody/hair-behind-long-hair-hime-cut-dark.png"
+            }
+          ]
+        },
+        {
+          "name": "Twin Tail",
+          "path": [
+            "Hair behind",
+            "Twin Tail"
+          ],
+          "isGroup": true,
+          "hidden": false,
+          "children": [
+            {
+              "name": "Blondie",
+              "path": [
+                "Hair behind",
+                "Twin Tail",
+                "Blondie"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 15,
+              "left": 68,
+              "top": 129,
+              "width": 822,
+              "height": 1019,
+              "file": "assets/fullbody/hair-behind-twin-tail-blondie.png"
+            },
+            {
+              "name": "Silver",
+              "path": [
+                "Hair behind",
+                "Twin Tail",
+                "Silver"
+              ],
+              "isGroup": false,
+              "hidden": false,
+              "z": 16,
+              "left": 68,
+              "top": 129,
+              "width": 822,
+              "height": 1019,
+              "file": "assets/fullbody/hair-behind-twin-tail-silver.png"
+            },
+            {
+              "name": "Pink",
+              "path": [
+                "Hair behind",
+                "Twin Tail",
+                "Pink"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 17,
+              "left": 68,
+              "top": 129,
+              "width": 822,
+              "height": 1019,
+              "file": "assets/fullbody/hair-behind-twin-tail-pink.png"
+            },
+            {
+              "name": "Brown",
+              "path": [
+                "Hair behind",
+                "Twin Tail",
+                "Brown"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 18,
+              "left": 68,
+              "top": 129,
+              "width": 822,
+              "height": 1019,
+              "file": "assets/fullbody/hair-behind-twin-tail-brown.png"
+            },
+            {
+              "name": "dark",
+              "path": [
+                "Hair behind",
+                "Twin Tail",
+                "dark"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 19,
+              "left": 68,
+              "top": 129,
+              "width": 822,
+              "height": 1019,
+              "file": "assets/fullbody/hair-behind-twin-tail-dark.png"
+            }
+          ]
+        },
+        {
+          "name": "Short Hair",
+          "path": [
+            "Hair behind",
+            "Short Hair"
+          ],
+          "isGroup": true,
+          "hidden": true,
+          "children": [
+            {
+              "name": "Blondie",
+              "path": [
+                "Hair behind",
+                "Short Hair",
+                "Blondie"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 20,
+              "left": 68,
+              "top": 129,
+              "width": 687,
+              "height": 1019,
+              "file": "assets/fullbody/hair-behind-short-hair-blondie.png"
+            },
+            {
+              "name": "Silver",
+              "path": [
+                "Hair behind",
+                "Short Hair",
+                "Silver"
+              ],
+              "isGroup": false,
+              "hidden": false,
+              "z": 21,
+              "left": 68,
+              "top": 129,
+              "width": 687,
+              "height": 1019,
+              "file": "assets/fullbody/hair-behind-short-hair-silver.png"
+            },
+            {
+              "name": "Pink",
+              "path": [
+                "Hair behind",
+                "Short Hair",
+                "Pink"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 22,
+              "left": 68,
+              "top": 129,
+              "width": 687,
+              "height": 1019,
+              "file": "assets/fullbody/hair-behind-short-hair-pink.png"
+            },
+            {
+              "name": "Brown",
+              "path": [
+                "Hair behind",
+                "Short Hair",
+                "Brown"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 23,
+              "left": 68,
+              "top": 129,
+              "width": 687,
+              "height": 1019,
+              "file": "assets/fullbody/hair-behind-short-hair-brown.png"
+            },
+            {
+              "name": "Dark",
+              "path": [
+                "Hair behind",
+                "Short Hair",
+                "Dark"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 24,
+              "left": 68,
+              "top": 129,
+              "width": 687,
+              "height": 1019,
+              "file": "assets/fullbody/hair-behind-short-hair-dark.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Base Body",
+      "path": [
+        "Base Body"
+      ],
+      "isGroup": false,
+      "hidden": false,
+      "z": 25,
+      "left": 202,
+      "top": 182,
+      "width": 590,
+      "height": 1004,
+      "file": "assets/fullbody/base-body.png"
+    },
+    {
+      "name": "Blush",
+      "path": [
+        "Blush"
+      ],
+      "isGroup": true,
+      "hidden": false,
+      "children": [
+        {
+          "name": "1",
+          "path": [
+            "Blush",
+            "1"
+          ],
+          "isGroup": false,
+          "hidden": false,
+          "z": 26,
+          "left": 307,
+          "top": 481,
+          "width": 403,
+          "height": 144,
+          "file": "assets/fullbody/blush-1.png"
+        },
+        {
+          "name": "2",
+          "path": [
+            "Blush",
+            "2"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 27,
+          "left": 307,
+          "top": 469,
+          "width": 403,
+          "height": 166,
+          "file": "assets/fullbody/blush-2.png"
+        }
+      ]
+    },
+    {
+      "name": "Costume",
+      "path": [
+        "Costume"
+      ],
+      "isGroup": true,
+      "hidden": false,
+      "children": [
+        {
+          "name": "seifuku 1",
+          "path": [
+            "Costume",
+            "seifuku 1"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 28,
+          "left": 183,
+          "top": 714,
+          "width": 627,
+          "height": 431,
+          "file": "assets/fullbody/costume-seifuku-1.png"
+        },
+        {
+          "name": "seifuku 2",
+          "path": [
+            "Costume",
+            "seifuku 2"
+          ],
+          "isGroup": false,
+          "hidden": false,
+          "z": 29,
+          "left": 183,
+          "top": 714,
+          "width": 627,
+          "height": 431,
+          "file": "assets/fullbody/costume-seifuku-2.png"
+        },
+        {
+          "name": "Summer Dress",
+          "path": [
+            "Costume",
+            "Summer Dress"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 30,
+          "left": 264,
+          "top": 750,
+          "width": 467,
+          "height": 397,
+          "file": "assets/fullbody/costume-summer-dress.png"
+        },
+        {
+          "name": "Towel",
+          "path": [
+            "Costume",
+            "Towel"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 31,
+          "left": 264,
+          "top": 914,
+          "width": 467,
+          "height": 233,
+          "file": "assets/fullbody/costume-towel.png"
+        },
+        {
+          "name": "Sswimsuit",
+          "path": [
+            "Costume",
+            "Sswimsuit"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 32,
+          "left": 263,
+          "top": 730,
+          "width": 468,
+          "height": 417,
+          "file": "assets/fullbody/costume-sswimsuit.png"
+        },
+        {
+          "name": "Hoodie 1",
+          "path": [
+            "Costume",
+            "Hoodie 1"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 33,
+          "left": 199,
+          "top": 693,
+          "width": 596,
+          "height": 452,
+          "file": "assets/fullbody/costume-hoodie-1.png"
+        },
+        {
+          "name": "PE uniform",
+          "path": [
+            "Costume",
+            "PE uniform"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 34,
+          "left": 199,
+          "top": 665,
+          "width": 596,
+          "height": 480,
+          "file": "assets/fullbody/costume-pe-uniform.png"
+        },
+        {
+          "name": "Winter outfit",
+          "path": [
+            "Costume",
+            "Winter outfit"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 35,
+          "left": 199,
+          "top": 666,
+          "width": 596,
+          "height": 495,
+          "file": "assets/fullbody/costume-winter-outfit.png"
+        },
+        {
+          "name": "Pajama",
+          "path": [
+            "Costume",
+            "Pajama"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 36,
+          "left": 199,
+          "top": 710,
+          "width": 596,
+          "height": 435,
+          "file": "assets/fullbody/costume-pajama.png"
+        }
+      ]
+    },
+    {
+      "name": "Hair front",
+      "path": [
+        "Hair front"
+      ],
+      "isGroup": true,
+      "hidden": false,
+      "children": [
+        {
+          "name": "Short Bob",
+          "path": [
+            "Hair front",
+            "Short Bob"
+          ],
+          "isGroup": true,
+          "hidden": true,
+          "children": [
+            {
+              "name": "Blondie",
+              "path": [
+                "Hair front",
+                "Short Bob",
+                "Blondie"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 37,
+              "left": 187,
+              "top": 117,
+              "width": 629,
+              "height": 620,
+              "file": "assets/fullbody/hair-front-short-bob-blondie.png"
+            },
+            {
+              "name": "Silver",
+              "path": [
+                "Hair front",
+                "Short Bob",
+                "Silver"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 38,
+              "left": 187,
+              "top": 117,
+              "width": 629,
+              "height": 620,
+              "file": "assets/fullbody/hair-front-short-bob-silver.png"
+            },
+            {
+              "name": "Pink",
+              "path": [
+                "Hair front",
+                "Short Bob",
+                "Pink"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 39,
+              "left": 187,
+              "top": 117,
+              "width": 629,
+              "height": 620,
+              "file": "assets/fullbody/hair-front-short-bob-pink.png"
+            },
+            {
+              "name": "Brown",
+              "path": [
+                "Hair front",
+                "Short Bob",
+                "Brown"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 40,
+              "left": 187,
+              "top": 117,
+              "width": 629,
+              "height": 620,
+              "file": "assets/fullbody/hair-front-short-bob-brown.png"
+            },
+            {
+              "name": "Dark ",
+              "path": [
+                "Hair front",
+                "Short Bob",
+                "Dark "
+              ],
+              "isGroup": false,
+              "hidden": false,
+              "z": 41,
+              "left": 187,
+              "top": 117,
+              "width": 629,
+              "height": 620,
+              "file": "assets/fullbody/hair-front-short-bob-dark.png"
+            }
+          ]
+        },
+        {
+          "name": "Hime Cut",
+          "path": [
+            "Hair front",
+            "Hime Cut"
+          ],
+          "isGroup": true,
+          "hidden": true,
+          "children": [
+            {
+              "name": "Blondie",
+              "path": [
+                "Hair front",
+                "Hime Cut",
+                "Blondie"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 42,
+              "left": 288,
+              "top": 168,
+              "width": 427,
+              "height": 752,
+              "file": "assets/fullbody/hair-front-hime-cut-blondie.png"
+            },
+            {
+              "name": "Silver",
+              "path": [
+                "Hair front",
+                "Hime Cut",
+                "Silver"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 43,
+              "left": 288,
+              "top": 168,
+              "width": 427,
+              "height": 752,
+              "file": "assets/fullbody/hair-front-hime-cut-silver.png"
+            },
+            {
+              "name": "Pink",
+              "path": [
+                "Hair front",
+                "Hime Cut",
+                "Pink"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 44,
+              "left": 288,
+              "top": 168,
+              "width": 427,
+              "height": 752,
+              "file": "assets/fullbody/hair-front-hime-cut-pink.png"
+            },
+            {
+              "name": "Brown",
+              "path": [
+                "Hair front",
+                "Hime Cut",
+                "Brown"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 45,
+              "left": 288,
+              "top": 168,
+              "width": 427,
+              "height": 752,
+              "file": "assets/fullbody/hair-front-hime-cut-brown.png"
+            },
+            {
+              "name": "Dark",
+              "path": [
+                "Hair front",
+                "Hime Cut",
+                "Dark"
+              ],
+              "isGroup": false,
+              "hidden": false,
+              "z": 46,
+              "left": 288,
+              "top": 168,
+              "width": 427,
+              "height": 752,
+              "file": "assets/fullbody/hair-front-hime-cut-dark.png"
+            }
+          ]
+        },
+        {
+          "name": "Long Hair",
+          "path": [
+            "Hair front",
+            "Long Hair"
+          ],
+          "isGroup": true,
+          "hidden": true,
+          "children": [
+            {
+              "name": "Blondie",
+              "path": [
+                "Hair front",
+                "Long Hair",
+                "Blondie"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 47,
+              "left": 272,
+              "top": 168,
+              "width": 459,
+              "height": 733,
+              "file": "assets/fullbody/hair-front-long-hair-blondie.png"
+            },
+            {
+              "name": "Silver",
+              "path": [
+                "Hair front",
+                "Long Hair",
+                "Silver"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 48,
+              "left": 272,
+              "top": 168,
+              "width": 459,
+              "height": 733,
+              "file": "assets/fullbody/hair-front-long-hair-silver.png"
+            },
+            {
+              "name": "Pink",
+              "path": [
+                "Hair front",
+                "Long Hair",
+                "Pink"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 49,
+              "left": 272,
+              "top": 168,
+              "width": 459,
+              "height": 733,
+              "file": "assets/fullbody/hair-front-long-hair-pink.png"
+            },
+            {
+              "name": "Brown",
+              "path": [
+                "Hair front",
+                "Long Hair",
+                "Brown"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 50,
+              "left": 272,
+              "top": 168,
+              "width": 459,
+              "height": 733,
+              "file": "assets/fullbody/hair-front-long-hair-brown.png"
+            },
+            {
+              "name": "Dark",
+              "path": [
+                "Hair front",
+                "Long Hair",
+                "Dark"
+              ],
+              "isGroup": false,
+              "hidden": false,
+              "z": 51,
+              "left": 272,
+              "top": 168,
+              "width": 459,
+              "height": 733,
+              "file": "assets/fullbody/hair-front-long-hair-dark.png"
+            }
+          ]
+        },
+        {
+          "name": "Twin tail / Short Hair",
+          "path": [
+            "Hair front",
+            "Twin tail / Short Hair"
+          ],
+          "isGroup": true,
+          "hidden": false,
+          "children": [
+            {
+              "name": "Blond",
+              "path": [
+                "Hair front",
+                "Twin tail / Short Hair",
+                "Blond"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 52,
+              "left": 288,
+              "top": 168,
+              "width": 427,
+              "height": 541,
+              "file": "assets/fullbody/hair-front-twin-tail-short-hair-blond.png"
+            },
+            {
+              "name": "Silver",
+              "path": [
+                "Hair front",
+                "Twin tail / Short Hair",
+                "Silver"
+              ],
+              "isGroup": false,
+              "hidden": false,
+              "z": 53,
+              "left": 288,
+              "top": 168,
+              "width": 427,
+              "height": 541,
+              "file": "assets/fullbody/hair-front-twin-tail-short-hair-silver.png"
+            },
+            {
+              "name": "Pink",
+              "path": [
+                "Hair front",
+                "Twin tail / Short Hair",
+                "Pink"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 54,
+              "left": 288,
+              "top": 168,
+              "width": 427,
+              "height": 541,
+              "file": "assets/fullbody/hair-front-twin-tail-short-hair-pink.png"
+            },
+            {
+              "name": "Brown",
+              "path": [
+                "Hair front",
+                "Twin tail / Short Hair",
+                "Brown"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 55,
+              "left": 288,
+              "top": 168,
+              "width": 427,
+              "height": 541,
+              "file": "assets/fullbody/hair-front-twin-tail-short-hair-brown.png"
+            },
+            {
+              "name": "Dark",
+              "path": [
+                "Hair front",
+                "Twin tail / Short Hair",
+                "Dark"
+              ],
+              "isGroup": false,
+              "hidden": true,
+              "z": 56,
+              "left": 288,
+              "top": 168,
+              "width": 427,
+              "height": 541,
+              "file": "assets/fullbody/hair-front-twin-tail-short-hair-dark.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Expression",
+      "path": [
+        "Expression"
+      ],
+      "isGroup": true,
+      "hidden": false,
+      "children": [
+        {
+          "name": "Smile",
+          "path": [
+            "Expression",
+            "Smile"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 57,
+          "left": 342,
+          "top": 408,
+          "width": 317,
+          "height": 209,
+          "file": "assets/fullbody/expression-smile.png"
+        },
+        {
+          "name": "Shocked",
+          "path": [
+            "Expression",
+            "Shocked"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 58,
+          "left": 333,
+          "top": 359,
+          "width": 334,
+          "height": 282,
+          "file": "assets/fullbody/expression-shocked.png"
+        },
+        {
+          "name": "normal",
+          "path": [
+            "Expression",
+            "normal"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 59,
+          "left": 342,
+          "top": 408,
+          "width": 317,
+          "height": 214,
+          "file": "assets/fullbody/expression-normal.png"
+        },
+        {
+          "name": "Delighted",
+          "path": [
+            "Expression",
+            "Delighted"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 60,
+          "left": 342,
+          "top": 408,
+          "width": 317,
+          "height": 241,
+          "file": "assets/fullbody/expression-delighted.png"
+        },
+        {
+          "name": "Sad",
+          "path": [
+            "Expression",
+            "Sad"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 61,
+          "left": 340,
+          "top": 394,
+          "width": 320,
+          "height": 222,
+          "file": "assets/fullbody/expression-sad.png"
+        },
+        {
+          "name": "Angry",
+          "path": [
+            "Expression",
+            "Angry"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 62,
+          "left": 346,
+          "top": 388,
+          "width": 308,
+          "height": 272,
+          "file": "assets/fullbody/expression-angry.png"
+        },
+        {
+          "name": "Smug",
+          "path": [
+            "Expression",
+            "Smug"
+          ],
+          "isGroup": false,
+          "hidden": false,
+          "z": 63,
+          "left": 338,
+          "top": 403,
+          "width": 323,
+          "height": 205,
+          "file": "assets/fullbody/expression-smug.png"
+        },
+        {
+          "name": "Annoyed",
+          "path": [
+            "Expression",
+            "Annoyed"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 64,
+          "left": 338,
+          "top": 403,
+          "width": 323,
+          "height": 211,
+          "file": "assets/fullbody/expression-annoyed.png"
+        },
+        {
+          "name": "Sleepy",
+          "path": [
+            "Expression",
+            "Sleepy"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 65,
+          "left": 345,
+          "top": 408,
+          "width": 309,
+          "height": 215,
+          "file": "assets/fullbody/expression-sleepy.png"
+        },
+        {
+          "name": "Smile 2",
+          "path": [
+            "Expression",
+            "Smile 2"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 66,
+          "left": 345,
+          "top": 408,
+          "width": 309,
+          "height": 209,
+          "file": "assets/fullbody/expression-smile-2.png"
+        },
+        {
+          "name": "Laugh",
+          "path": [
+            "Expression",
+            "Laugh"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 67,
+          "left": 345,
+          "top": 408,
+          "width": 309,
+          "height": 241,
+          "file": "assets/fullbody/expression-laugh.png"
+        }
+      ]
+    },
+    {
+      "name": "Accessories",
+      "path": [
+        "Accessories"
+      ],
+      "isGroup": true,
+      "hidden": false,
+      "children": [
+        {
+          "name": "Red Glasses",
+          "path": [
+            "Accessories",
+            "Red Glasses"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 68,
+          "left": 322,
+          "top": 475,
+          "width": 356,
+          "height": 94,
+          "file": "assets/fullbody/accessories-red-glasses.png"
+        },
+        {
+          "name": "Black Glasses",
+          "path": [
+            "Accessories",
+            "Black Glasses"
+          ],
+          "isGroup": false,
+          "hidden": false,
+          "z": 69,
+          "left": 322,
+          "top": 475,
+          "width": 356,
+          "height": 94,
+          "file": "assets/fullbody/accessories-black-glasses.png"
+        },
+        {
+          "name": "Circle Glasses",
+          "path": [
+            "Accessories",
+            "Circle Glasses"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 70,
+          "left": 321,
+          "top": 469,
+          "width": 360,
+          "height": 148,
+          "file": "assets/fullbody/accessories-circle-glasses.png"
+        },
+        {
+          "name": "Flower",
+          "path": [
+            "Accessories",
+            "Flower"
+          ],
+          "isGroup": false,
+          "hidden": true,
+          "z": 71,
+          "left": 634,
+          "top": 402,
+          "width": 79,
+          "height": 78,
+          "file": "assets/fullbody/accessories-flower.png"
+        },
+        {
+          "name": "Choker",
+          "path": [
+            "Accessories",
+            "Choker"
+          ],
+          "isGroup": false,
+          "hidden": false,
+          "z": 72,
+          "left": 434,
+          "top": 677,
+          "width": 127,
+          "height": 45,
+          "file": "assets/fullbody/accessories-choker.png"
+        }
+      ]
+    }
+  ]
+}
